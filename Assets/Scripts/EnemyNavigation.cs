@@ -14,7 +14,7 @@ public class EnemyNavigation : MonoBehaviour
 
     public Animator enemyAnimator;
 
-
+    public GameObject colisiondamage;
 
     public bool isDead = false;
     void Start()
@@ -58,6 +58,7 @@ public class EnemyNavigation : MonoBehaviour
         
         Debug.Log("Enemy is Dead.");
         enemyAnimator.SetTrigger("Die");
+        Destroy(colisiondamage);
         agent.isStopped = true;
         isDead = true;
     }
