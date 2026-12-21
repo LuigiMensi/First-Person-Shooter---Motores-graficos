@@ -37,7 +37,7 @@ namespace StarterAssets
 		public GameObject proyectilePrefab;
 		public Transform proyectileSpawnPoint;
 		public float velocidadBalas;
-
+		public ParticleSystem ParticulasDisparo;
 
 
 
@@ -99,6 +99,8 @@ namespace StarterAssets
 			newProjectile.GetComponent<Rigidbody>().AddForce(proyectileSpawnPoint.up * velocidadBalas, ForceMode.Impulse);
 
 			Destroy(newProjectile, 5f);
+
+			ParticulasDisparo.Play();
 
 		}
 
