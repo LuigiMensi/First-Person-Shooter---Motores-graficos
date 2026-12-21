@@ -13,6 +13,7 @@ public class ReceiveDamage : MonoBehaviour
     public Image healthBar;
     public Image healthBar2;
     public int health;
+    public int healthMax;
     public EnemyNavigation enemyNavigation;
     //public TextMeshProUGUI enemyText;
     public NewWinCondition winconditioon;
@@ -23,6 +24,7 @@ public class ReceiveDamage : MonoBehaviour
     public int enemigosMuertos;
 
     public GameObject Counter;
+    public GameObject ExtraGameObject;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -72,6 +74,7 @@ public class ReceiveDamage : MonoBehaviour
                 Destroy(healthBar);
                 Destroy(healthText);
                 Destroy(healthBar2);
+                Destroy(ExtraGameObject);
                 enemigosMuertos = enemigosMuertos + 1;
                 //Instantiate(Counter);
                 

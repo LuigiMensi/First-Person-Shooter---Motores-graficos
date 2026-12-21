@@ -238,6 +238,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   winPanel: {fileID: 0}
   losePanel: {fileID: 0}
+  vida: 0
+  texto: {fileID: 0}
   move: {x: 0, y: 0}
   look: {x: 0, y: 0}
   jump: 0
@@ -249,6 +251,7 @@ MonoBehaviour:
   proyectilePrefab: {fileID: 1297120666794939415, guid: 436b41102993da84ebc2a16cde09ad1b, type: 3}
   proyectileSpawnPoint: {fileID: 0}
   velocidadBalas: 20
+  ParticulasDisparo: {fileID: 0}
 --- !u!114 &5496750683204074395
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -363,7 +366,6 @@ MonoBehaviour:
   losePanel: {fileID: 0}
   totalEnemigos: 0
   enemigosMuertos: 0
-  Enemytext: {fileID: 0}
 --- !u!1 &8323689799060966733
 GameObject:
   m_ObjectHideFlags: 0
