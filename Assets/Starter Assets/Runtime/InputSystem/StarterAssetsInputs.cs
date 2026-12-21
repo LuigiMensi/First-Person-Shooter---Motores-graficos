@@ -154,7 +154,35 @@ namespace StarterAssets
 					losePanel.SetActive(true);
 					Time.timeScale = 0f;
 				}
-                
+            
+
+            }
+            if (other.CompareTag("BalaPequena"))
+            {
+
+                vida = vida - 5;
+
+                if (vida <= 0)
+                {
+                    Destroy(other.gameObject);
+                    losePanel.SetActive(true);
+                    Time.timeScale = 0f;
+                }
+
+
+            }
+            if (other.CompareTag("BalaGrande"))
+            {
+
+                vida = vida - 15;
+
+                if (vida <= 0)
+                {
+                    Destroy(other.gameObject);
+                    losePanel.SetActive(true);
+                    Time.timeScale = 0f;
+                }
+
 
             }
             /*private void OnCollisionEnter(Collision collision)

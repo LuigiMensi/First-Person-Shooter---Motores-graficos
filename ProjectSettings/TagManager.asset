@@ -10,6 +10,8 @@ TagManager:
   - Item
   - Collision
   - PlayerTecho
+  - BalaGrande
+  - BalaPequena
   layers:
   - Default
   - TransparentFX

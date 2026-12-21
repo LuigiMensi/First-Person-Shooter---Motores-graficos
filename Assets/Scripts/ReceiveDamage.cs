@@ -25,6 +25,9 @@ public class ReceiveDamage : MonoBehaviour
 
     public GameObject Counter;
     public GameObject ExtraGameObject;
+    public GameObject ExtraGameObject2;
+    public ParticleSystem ParticulasDano;
+    public ParticleSystem ParticulasMuerte;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -49,6 +52,20 @@ public class ReceiveDamage : MonoBehaviour
             winPanel.SetActive(true);
 
         }*/
+        if (health <= 0)
+        {
+            Debug.Log("Player is dead");
+            enemyNavigation.Die();
+
+            ParticulasMuerte.Play();
+
+            Destroy(healthBar);
+            Destroy(healthText);
+            Destroy(healthBar2);
+            Destroy(ExtraGameObject);
+            Destroy(ExtraGameObject2);
+
+        }
     }
 
     private void OnTriggerEnter(Collider other)
@@ -65,22 +82,12 @@ public class ReceiveDamage : MonoBehaviour
             healthBar.fillAmount = health/100f;
            
             Debug.Log("Current Health: " + health);
+            
+            //if (health > 0)
+          //  {
+         //       ParticulasDano.Play();
+       //     }
 
-            if (health <= 0)
-            {
-                Debug.Log("Player is dead");
-                enemyNavigation.Die();
-                
-                Destroy(healthBar);
-                Destroy(healthText);
-                Destroy(healthBar2);
-                Destroy(ExtraGameObject);
-                enemigosMuertos = enemigosMuertos + 1;
-                //Instantiate(Counter);
-                
-
-
-            }
 
         }
 
