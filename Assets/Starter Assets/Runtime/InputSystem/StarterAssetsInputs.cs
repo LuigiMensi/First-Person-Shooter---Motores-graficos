@@ -17,7 +17,8 @@ namespace StarterAssets
 		public GameObject losePanel;
 		public int vida;
 		public Text texto;
-
+		[SerializeField] AudioSource AudioSource;
+		[SerializeField] AudioClip shotClip;
 
 		[Header("Character Input Values")]
 		public Vector2 move;
@@ -38,13 +39,13 @@ namespace StarterAssets
 		public Transform proyectileSpawnPoint;
 		public float velocidadBalas;
 		public ParticleSystem ParticulasDisparo;
-
+        public Image healthBar;
 
 
 #if ENABLE_INPUT_SYSTEM
 
 
-		private void Start()
+        private void Start()
 		{
 
 
@@ -101,6 +102,7 @@ namespace StarterAssets
 			Destroy(newProjectile, 5f);
 
 			ParticulasDisparo.Play();
+			AudioSource.PlayOneShot(shotClip);
 
 		}
 
@@ -146,9 +148,9 @@ namespace StarterAssets
 			if (other.CompareTag("Enemy"))
 			{
 
-				vida = vida - 25; 
-
-				if (vida <= 0)
+				vida = vida - 25;
+                healthBar.fillAmount = vida / 100f;
+                if (vida <= 0)
 				{
 					Destroy(other.gameObject);
 					losePanel.SetActive(true);
@@ -161,7 +163,7 @@ namespace StarterAssets
             {
 
                 vida = vida - 5;
-
+                healthBar.fillAmount = vida / 100f;
                 if (vida <= 0)
                 {
                     Destroy(other.gameObject);
@@ -175,7 +177,7 @@ namespace StarterAssets
             {
 
                 vida = vida - 15;
-
+                healthBar.fillAmount = vida / 100f;
                 if (vida <= 0)
                 {
                     Destroy(other.gameObject);

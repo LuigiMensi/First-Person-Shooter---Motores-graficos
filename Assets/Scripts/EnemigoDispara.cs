@@ -7,6 +7,7 @@ public class EnemigoDispara : MonoBehaviour
     public GameObject Bala;
     public Transform PuntoDeDisparo;
     public int velocidadBalas;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {

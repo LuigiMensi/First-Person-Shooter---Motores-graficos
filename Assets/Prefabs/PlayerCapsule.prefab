@@ -129,6 +129,7 @@ GameObject:
   - component: {fileID: 1669317023212683376}
   - component: {fileID: 5496750683204074395}
   - component: {fileID: 5835871776429075802}
+  - component: {fileID: -5175247788243356966}
   m_Layer: 8
   m_Name: PlayerCapsule
   m_TagString: Player
@@ -240,6 +241,8 @@ MonoBehaviour:
   losePanel: {fileID: 0}
   vida: 0
   texto: {fileID: 0}
+  AudioSource: {fileID: 0}
+  shotClip: {fileID: 8300000, guid: dd977701a82eb614a86ec7cb9ce5bdc1, type: 3}
   move: {x: 0, y: 0}
   look: {x: 0, y: 0}
   jump: 0
@@ -366,6 +369,14 @@ MonoBehaviour:
   losePanel: {fileID: 0}
   totalEnemigos: 0
   enemigosMuertos: 0
+--- !u!81 &-5175247788243356966
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5757545810368913268}
+  m_Enabled: 1
 --- !u!1 &8323689799060966733
 GameObject:
   m_ObjectHideFlags: 0
