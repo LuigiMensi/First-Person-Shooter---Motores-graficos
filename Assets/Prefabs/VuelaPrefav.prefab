@@ -36,10 +36,10 @@ Transform:
   m_LocalScale: {x: 1, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 3270907243140686296}
-  - {fileID: 7607428336597760916}
   - {fileID: 4162851195421407717}
   - {fileID: 4828986693522039590}
+  - {fileID: 3270907243140686296}
+  - {fileID: 7607428336597760916}
   - {fileID: 7307900499064508647}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -201,7 +201,7 @@ MonoBehaviour:
   totalEnemigos: 0
   enemigosMuertos: 0
   Counter: {fileID: 0}
-  ExtraGameObject: {fileID: 247910235587059417}
+  ExtraGameObject: {fileID: 2751497484602145634}
   ExtraGameObject2: {fileID: 247910235587059417}
   ParticulasDano: {fileID: 5440034020482507794}
   ParticulasMuerte: {fileID: 7785906346318657068}
@@ -466,7 +466,7 @@ ParticleSystem:
   emitterVelocityMode: 1
   looping: 0
   prewarm: 0
-  playOnAwake: 1
+  playOnAwake: 0
   useUnscaledTime: 0
   autoRandomSeed: 1
   startDelay:
@@ -2764,7 +2764,7 @@ ParticleSystem:
   emitterVelocityMode: 1
   looping: 0
   prewarm: 0
-  playOnAwake: 1
+  playOnAwake: 0
   useUnscaledTime: 0
   autoRandomSeed: 1
   startDelay:
@@ -5412,6 +5412,11 @@ PrefabInstance:
       addedObject: {fileID: 1941113800794016900}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1d0759c2ee490984c9d20f42dd965684, type: 3}
+--- !u!1 &2751497484602145634 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3837000792463665328, guid: 1d0759c2ee490984c9d20f42dd965684, type: 3}
+  m_PrefabInstance: {fileID: 1373751295863100370}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &3270907243140686296 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4500243130544566794, guid: 1d0759c2ee490984c9d20f42dd965684, type: 3}

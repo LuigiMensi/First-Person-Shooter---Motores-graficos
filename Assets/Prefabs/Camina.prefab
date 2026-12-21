@@ -169,6 +169,7 @@ MonoBehaviour:
   enemigosMuertos: 0
   Counter: {fileID: 0}
   ExtraGameObject: {fileID: 5171704745455240648}
+  ExtraGameObject2: {fileID: 0}
   ParticulasDano: {fileID: 3334687974442785098}
   ParticulasMuerte: {fileID: 6208189239017691625}
 --- !u!114 &1983000816110478767
@@ -434,7 +435,7 @@ ParticleSystem:
   emitterVelocityMode: 1
   looping: 0
   prewarm: 0
-  playOnAwake: 1
+  playOnAwake: 0
   useUnscaledTime: 0
   autoRandomSeed: 1
   startDelay:
@@ -2763,7 +2764,7 @@ ParticleSystem:
   emitterVelocityMode: 1
   looping: 0
   prewarm: 0
-  playOnAwake: 1
+  playOnAwake: 0
   useUnscaledTime: 0
   autoRandomSeed: 1
   startDelay:

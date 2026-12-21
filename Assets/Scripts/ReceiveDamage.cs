@@ -52,20 +52,7 @@ public class ReceiveDamage : MonoBehaviour
             winPanel.SetActive(true);
 
         }*/
-        if (health <= 0)
-        {
-            Debug.Log("Player is dead");
-            enemyNavigation.Die();
 
-            ParticulasMuerte.Play();
-
-            Destroy(healthBar);
-            Destroy(healthText);
-            Destroy(healthBar2);
-            Destroy(ExtraGameObject);
-            Destroy(ExtraGameObject2);
-
-        }
     }
 
     private void OnTriggerEnter(Collider other)
@@ -83,10 +70,25 @@ public class ReceiveDamage : MonoBehaviour
            
             Debug.Log("Current Health: " + health);
             
-            //if (health > 0)
-          //  {
-         //       ParticulasDano.Play();
-       //     }
+            if (health > 0)
+            {
+               ParticulasDano.Play();
+            }
+            if (health <= 0)
+            {
+                Debug.Log("Player is dead");
+                enemyNavigation.Die();
+
+
+
+                Destroy(healthBar);
+                Destroy(healthText);
+                Destroy(healthBar2);
+                Destroy(ExtraGameObject);
+                ParticulasMuerte.Play();
+                Destroy(ExtraGameObject2);
+
+            }
 
 
         }
